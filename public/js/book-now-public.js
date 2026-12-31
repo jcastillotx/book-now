@@ -150,7 +150,7 @@
                 customer_name: name,
                 customer_email: email,
                 customer_phone: $('#customer_phone').val(),
-                customer_notes: $('#customer_notes').val(),
+                notes: $('#customer_notes').val(),
                 timezone: Intl.DateTimeFormat().resolvedOptions().timeZone
             };
 
